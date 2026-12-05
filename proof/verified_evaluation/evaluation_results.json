@@ -1,0 +1,36 @@
+[
+    {
+        "dataset": "Domain 1 Held-Out Evaluation",
+        "images": 160,
+        "class_0_count": 81,
+        "class_1_count": 79,
+        "accuracy": 0.95625,
+        "balanced_accuracy": 0.9567901234567902,
+        "sensitivity": 1.0,
+        "specificity": 0.9135802469135802,
+        "precision": 0.9186046511627907,
+        "f1": 0.9575757575757575,
+        "auroc": 0.9985935302390998,
+        "TN": 74,
+        "FP": 7,
+        "FN": 0,
+        "TP": 79
+    },
+    {
+        "dataset": "Domain 2 Unseen Test",
+        "images": 3008,
+        "class_0_count": 514,
+        "class_1_count": 2494,
+        "accuracy": 0.8291223404255319,
+        "balanced_accuracy": 0.5,
+        "sensitivity": 1.0,
+        "specificity": 0.0,
+        "precision": 0.8291223404255319,
+        "f1": 0.9065794256633951,
+        "auroc": 0.86209782856287,
+        "TN": 0,
+        "FP": 514,
+        "FN": 0,
+        "TP": 2494
+    }
+]
